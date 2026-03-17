@@ -1,0 +1,97 @@
+{
+    "name" : "破防吧！前任！",
+    "appid" : "__UNI__5700B60",
+    "description" : "",
+    "versionName" : "1.0.4",
+    "versionCode" : 104,
+    "transformPx" : false,
+    /* 5+App特有相关 */
+    "app-plus" : {
+        "usingComponents" : true,
+        "nvueStyleCompiler" : "uni-app",
+        "compilerVersion" : 3,
+        "splashscreen" : {
+            "alwaysShowBeforeRender" : true,
+            "waiting" : true,
+            "autoclose" : true,
+            "delay" : 0
+        },
+        /* 模块配置 */
+        "modules" : {},
+        /* 应用发布信息 */
+        "distribute" : {
+            /* android打包配置 */
+            "android" : {
+                "permissions" : [
+                    "<uses-permission android:name=\"android.permission.CHANGE_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.MOUNT_UNMOUNT_FILESYSTEMS\"/>",
+                    "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_LOGS\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera.autofocus\"/>",
+                    "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+                    "<uses-permission android:name=\"android.permission.GET_ACCOUNTS\"/>",
+                    "<uses-permission android:name=\"android.permission.READ_PHONE_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.CHANGE_WIFI_STATE\"/>",
+                    "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>",
+                    "<uses-permission android:name=\"android.permission.FLASHLIGHT\"/>",
+                    "<uses-feature android:name=\"android.hardware.camera\"/>",
+                    "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>"
+                ]
+            },
+            /* ios打包配置 */
+            "ios" : {
+                "dSYMs" : false
+            },
+            /* SDK配置 */
+            "sdkConfigs" : {}
+        }
+    },
+    /* 快应用特有相关 */
+    "quickapp" : {},
+    /* 小程序特有相关 */
+    "mp-weixin" : {
+        "appid" : "",
+        "setting" : {
+            "urlCheck" : false
+        },
+        "usingComponents" : true
+    },
+    "mp-alipay" : {
+        "usingComponents" : true
+    },
+    "mp-baidu" : {
+        "usingComponents" : true
+    },
+    "mp-toutiao" : {
+        "usingComponents" : true
+    },
+    "uniStatistics" : {
+        "enable" : false
+    },
+    "vueVersion" : "3",
+    "app-harmony" : {
+        "distribute" : {
+            "bundleName" : "chat_with_ex.huawei.com",
+            "signingConfigs" : {
+                "default" : {
+                    "certpath" : "c:\\Users\\zzx50\\AppData\\Roaming\\HBuilder X\\extensions\\launcher\\agc-certs\\1762091152294.cer",
+                    "keyAlias" : "debugKey",
+                    "keyPassword" : "0000001B9DCCBD87F880490FB7CDBEC03A4AAA7DEC8F79616CD20E123B04A2BEF771E7DC170FF9F1C70C6C",
+                    "profile" : "c:\\Users\\zzx50\\AppData\\Roaming\\HBuilder X\\extensions\\launcher\\agc-certs\\1762091152294.p7b",
+                    "signAlg" : "SHA256withECDSA",
+                    "storeFile" : "c:\\Users\\zzx50\\AppData\\Roaming\\HBuilder X\\extensions\\launcher\\agc-certs\\1762091152294.p12",
+                    "storePassword" : "0000001B9DCCBD87F880490FB7CDBEC03A4AAA7DEC8F79616CD20E123B04A2BEF771E7DC170FF9F1C70C6C"
+                }
+            },
+            "icons" : {
+                "foreground" : "static/icon/boy.png",
+                "background" : "static/icon/boy.png"
+            },
+            "splashScreens" : {
+                "startWindowIcon" : "static/icon/boy.png"
+            }
+        }
+    }
+}
